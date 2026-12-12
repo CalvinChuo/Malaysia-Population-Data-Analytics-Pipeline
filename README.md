@@ -1,5 +1,6 @@
 # Malaysia-Population-Data-Analytics-Pipeline
 A simple data pipeline to extract data from public api to microsoft sql server. Queries were then done to do simple analytics to produce a visualized dashboard.
+![](Analysis%20of%20Population%20in%20Malaysia%20(1980-2026).png)
 
 Workflow of this project:
 - Data Extraction  (api.py)
